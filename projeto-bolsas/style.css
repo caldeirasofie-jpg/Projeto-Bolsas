@@ -1,7 +1,8 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans", sans-serif;
 }
 
 :root {
@@ -13,18 +14,291 @@
   --corPrimaria: #038f26;
 }
 
-body {
-  font-family:
-    "Inter",
-    system-ui,
-    -apple-system,
-    Arial,
-    sans-serif;
-  color: var(--corTexto);
-  background: var(--corFundo);
-  line-height: 1.4;
+/* header */
+header {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 75px;
+    background-color: #fff;
+    
+    a {
+    font-weight: 500px;
+    font-size: 00px;
+    text-decoration: none;
+    color: #2b2b2b; 
+  }
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
 }
 
-a {
-  text-decoration: none;
+.logo img {
+    width: 200px;
+    height: 200px;
 }
+
+
+.carrinho {
+    width: 40px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.carrinho img {
+    width: 24px;
+    height: 24px;
+}
+}
+
+/* menu */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex: 1;
+}
+
+.menu a {
+    font-size: 14px;
+    font-weight: 500px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #009b27;
+}
+
+.menu a.active {
+    color: #009b27;
+}
+
+
+/* body */
+body {
+    font-family: "Google Sans", sans-serif;
+    color: #2b2b2b;
+    background: #fff;
+}
+
+
+/* banner */
+.banner {
+    width: 100%;
+    height: 300px;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    padding-left: 13%;
+     overflow: hidden;
+}
+
+.banner-text {
+    width: 38%;
+
+    z-index: 2;
+}
+
+.banner-text h1 {
+    font-size: 40px;
+
+    line-height: 1.15;
+
+    font-weight: 400;
+
+    margin-bottom: 18px;
+}
+
+.banner-text p {
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: #555;
+
+    margin-bottom: 22px;
+}
+
+.banner-image {
+    width: 50%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* botão */
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #009b26;
+    color: white;
+    width: 120px;
+    height: 35px;
+    font-size: 10px;
+    font-weight: 200px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.botao:hover {
+    text-decoration: none;
+    background-color: #007c1f;
+}
+
+/* produtos */
+.produtos {
+    width: 76%;
+
+    margin: 25px auto 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    column-gap: 20px;
+
+    row-gap: 20px;
+
+    padding-bottom: 28px;
+}
+
+
+
+.produto {
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-3px);
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 50%;
+
+    background-color: #f5f7f8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    margin-bottom: 9px;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: 0.3s;
+}
+
+.produto:hover img {
+    transform: scale(1.03);
+}
+
+
+/* NOME */
+
+.produto h3 {
+    font-size: 14px;
+     font-weight: 200px;
+      margin-bottom: 7px;
+}
+
+
+/* PREÇO */
+
+.produto p {
+    font-size: 10px;
+    color: #555;
+}
+
+
+
+/* footer */
+footer {
+    width: 100%;
+}
+
+
+/* redes */
+
+.redes {
+    height: 10px;
+    width: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+.redes-sociais{
+
+display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+
+}
+
+/* LINKS */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    font-size: 14px;
+    color: #222;
+     text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #009b26;
+}
+
+/* Parte inferior */
+
+.copyright {
+    width: 100%;
+    background-color: #f1f1f1;
+    padding: 25px 10px;
+}
+
+.copyright p {
+    margin: 0;
+    display: block;
+    color: #555555;
+    font-size: 15px;
+    text-align: center;
+    align-items: center;
+}
+
+
